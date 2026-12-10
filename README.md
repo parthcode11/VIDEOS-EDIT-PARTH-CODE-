@@ -2,7 +2,7 @@
 
 Free viral video effects for Instagram Reels, TikTok and YouTube Shorts, made inside Claude Code. Drop your video into Claude, type `/effects` and the name of an effect. That's the whole edit.
 
-Made by [@vibha.in.progress](https://instagram.com/vibha.in.progress) 💛
+Made by [Parth Dubey]💛
 
 > **Want the full studio?** These are the free starter versions from **[Hop Studio, my AI video editing studio inside Claude](https://vibha.is/ai-video-studio?source=effects-repo)**: 300+ video effects, 47 caption styles and 190+ sound effects, with sound design and hand-tuned timing. It runs on the Claude plan you already have.
 
